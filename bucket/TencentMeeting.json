@@ -1,5 +1,5 @@
 {
-    "version": "3.49.3.407",
+    "version": "3.50.0.441",
     "description": "Based on Tencent's 20 years of experience in audio and video communications, Tencent Meeting provides one-stop audio and video conferencing solutions that enable you to experience high-definition and smooth meetings and conference collaboration anytime and anywhere.",
     "homepage": "https://meeting.tencent.com/",
     "license": {
@@ -7,8 +7,8 @@
         "url": "https://meeting.tencent.com/declare.html"
     },
     "notes": "We don't persist your Tencent Meeting data, they are still storaged in \"$env:APPDATA\\Tencent\\WeMeet\".",
-    "url": "https://updatecdn.meeting.qq.com/cos/7ae306d2309553a224789900caf70383/TencentMeeting_0300000000_3.49.3.407.publish.officialwebsite.exe#/dl.7z",
-    "hash": "5383e850aac57298e82decb8214fd4650ca422ed8ff622e619957828e20ca454",
+    "url": "https://updatecdn.meeting.qq.com/cos/bd0346e14e8affa2d5d99b00e622ee1b/TencentMeeting_0300000000_3.50.0.441.publish.officialwebsite.exe#/dl.7z",
+    "hash": "7907687f70a379f78f06126bb483e2d4dd33c9bfe976a850971db284fffae7b5",
     "pre_install": "Rename-Item -Path \"$dir\\`$_*_\" -NewName \"$version\" -Force",
     "post_install": [
         "Remove-Item \"$dir\\$*\" -Recurse -Force -ErrorAction SilentlyContinue",
